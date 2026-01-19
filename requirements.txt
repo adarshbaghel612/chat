@@ -1,9 +1,4 @@
-fastapi
-uvicorn
-sqlalchemy
-python-jose
-passlib[bcrypt]
-python-multipart
-pydantic
-python-dotenv
-langchain_google_genai
+streamlit==1.39.0
+requests==2.32.3
+python-dotenv==1.0.1
+watchdog==4.0.1
